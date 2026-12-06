@@ -1,0 +1,15 @@
+#include <vector>
+
+std::vector<int> digitize(unsigned long n) 
+{
+  if (n == 0) {
+    return std::vector<int>({0});
+  }
+  std::vector<int> reversed;
+  while(n >= 1) {
+    int num = (long long) n % 10;
+    reversed.push_back(num);
+    n /= 10;
+  }
+  return reversed;
+}
