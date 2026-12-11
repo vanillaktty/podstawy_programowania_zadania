@@ -1,0 +1,19 @@
+#include <vector>
+
+bool betterThanAverage(std::vector<int> classPoints, int yourPoints) {
+  
+  float sumClass=yourPoints;
+  int classCount = classPoints.size()+1;
+    
+  for(size_t i=0 ;i < classPoints.size(); i++){
+    sumClass +=classPoints[i];
+  }
+  
+  float average = sumClass/classCount;
+  
+  if (average > yourPoints)
+    return false;
+    
+  if (average < yourPoints)
+    return true;
+}
